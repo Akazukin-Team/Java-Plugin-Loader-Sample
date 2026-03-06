@@ -15,24 +15,6 @@ try (FileInputStream fis = new FileInputStream(new File(parent.rootDir.getPath()
 
 publishing {
     repositories {
-        maven {
-            name = 'Releases'
-            url = uri('https://maven.akazukin.org/refer/maven-<PLACEHOLDER_MAVEN>-releases/')
-            credentials {
-                username = project.hasProperty('repository.username') ? project['repository.username'] : System.getenv('REPOSITORY_USERNAME')
-                password = project.hasProperty('repository.password') ? project['repository.password'] : System.getenv('REPOSITORY_PASSWORD')
-            }
-        }
-
-        maven {
-            name = 'Snapshots'
-            url = uri('https://maven.akazukin.org/refer/maven-<PLACEHOLDER_MAVEN>-snapshots/')
-            credentials {
-                username = project.hasProperty('repository.username') ? project['repository.username'] : System.getenv('REPOSITORY_USERNAME')
-                password = project.hasProperty('repository.password') ? project['repository.password'] : System.getenv('REPOSITORY_PASSWORD')
-            }
-        }
-
         mavenLocal()
     }
 

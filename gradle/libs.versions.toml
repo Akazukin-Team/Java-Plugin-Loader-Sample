@@ -1,5 +1,6 @@
 [versions]
 #App deps
+akz-loader = "1.0.0"
 lombok = "1.18.42"
 jetbrains-annotation = "26.1.0"
 slf4j = "2.1.0-alpha1"
@@ -20,6 +21,7 @@ runTask = "2.2.3"
 
 [libraries]
 #App deps
+akz-laoder = { module = "org.akazukin:plugin-loader", version.ref = "akz-loader" }
 lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
 jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "jetbrains-annotation" }
 slf4j = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }

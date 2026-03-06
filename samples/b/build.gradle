@@ -1,0 +1,9 @@
+plugins {
+    id 'buildlogic.java-module-conventions'
+}
+
+dependencies {
+    compileOnly project(':samples:a')
+
+    compileOnly libs.akz.laoder
+}

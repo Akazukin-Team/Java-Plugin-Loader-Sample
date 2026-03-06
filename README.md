@@ -1,6 +1,6 @@
-# <PLACEHOLDER_NAME>
+# Plugin Sample
 
-[![Build Status](https://github.com/Akazukin-Team/<PLACEHOLDER_REPO>/actions/workflows/build.yml/badge.svg)](https://github.com/Akazukin-Team/<PLACEHOLDER_REPO>/actions/workflows/build.yml)
+[![Build Status](https://github.com/Akazukin-Team/Java-Plugin-Loader-Sample/actions/workflows/build.yml/badge.svg)](https://github.com/Akazukin-Team/Java-Plugin-Loader-Sample/actions/workflows/build.yml)
 
 <PLACEHOLDER_DESCRIPTION>
 
@@ -54,7 +54,7 @@ Make sure you have the following installed:
    ```xml
    <dependency>
        <groupId>org.akazukin</groupId>
-       <artifactId><PLACEHOLDER_ARTIFACT></artifactId>
+       <artifactId>plugin-loader-sample</artifactId>
        <version>VERSION</version>
    </dependency>
    ```
@@ -74,7 +74,7 @@ Make sure you have the following installed:
 
 2. Add the dependency to the `dependencies` block in your `build.gradle` file:
    ```groovy
-   implementation 'org.akazukin:<PLACEHOLDER_ARTIFACT>:<VERSION>'
+   implementation 'org.akazukin:plugin-loader-sample:<VERSION>'
    ```
 
 ---
@@ -93,8 +93,8 @@ To build the project from source, follow these steps:
 1. Clone the repository:
 
    ```shell
-   git clone https://github.com/Akazukin-Team/<PLACEHOLDER_REPO>.git
-   cd <PLACEHOLDER_REPO>
+   git clone https://github.com/Akazukin-Team/Java-Plugin-Loader-Sample.git
+   cd Java-Plugin-Loader-Sample
    ```
 
 2. Build the project with Gradle:
