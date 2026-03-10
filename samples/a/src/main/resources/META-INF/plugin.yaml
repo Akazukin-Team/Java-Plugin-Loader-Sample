@@ -1,0 +1,5 @@
+id: sample-a
+name: SampleA
+version: 1.0.0
+description: A sample plugin for a simple implementation
+main-class: org.akazukin.plugin.samplea.SampleA

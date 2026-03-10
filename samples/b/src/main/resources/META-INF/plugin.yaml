@@ -1,0 +1,9 @@
+id: sample-b
+name: SampleB
+version: 1.0.0
+description: A sample plugin for a simple implementation
+main-class: org.akazukin.plugin.sampleb.SampleB
+
+dependencies:
+  - id: sample-a
+    version: 1.0.0
